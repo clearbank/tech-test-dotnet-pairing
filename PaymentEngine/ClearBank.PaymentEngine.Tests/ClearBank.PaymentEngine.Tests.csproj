@@ -25,7 +25,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\ClearBank.PaymentEngine\ClearBank.PaymentEngine.csproj" />
+    <ProjectReference Include="..\ClearBank.PaymentEngine.Api\ClearBank.PaymentEngine.Api.csproj" />
   </ItemGroup>
 
 </Project>

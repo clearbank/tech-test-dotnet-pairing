@@ -1,4 +1,4 @@
-namespace ClearBank.PaymentEngine.Types
+namespace ClearBank.PaymentEngine.Api.Models
 {
     public class Account
     {

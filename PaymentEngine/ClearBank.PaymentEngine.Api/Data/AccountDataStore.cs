@@ -1,10 +1,10 @@
-using ClearBank.PaymentEngine.Types;
+using ClearBank.PaymentEngine.Api.Models;
 
-namespace ClearBank.PaymentEngine.Data
+namespace ClearBank.PaymentEngine.Api.Data
 {
     public class AccountDataStore
     {
-        public Account GetAccount(string accountNumber)
+        public Account? GetAccount(string accountNumber)
         {
             // Access database to retrieve account, code removed for brevity
             return new Account();
