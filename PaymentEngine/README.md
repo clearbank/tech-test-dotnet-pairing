@@ -14,6 +14,7 @@ Requires the [.NET 10 SDK](https://dotnet.microsoft.com/download/dotnet/10.0).
 cd PaymentEngine
 dotnet build
 dotnet test
+dotnet run --project ClearBank.PaymentEngine.Api
 ```
 
 ## Testing

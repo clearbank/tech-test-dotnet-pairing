@@ -2,11 +2,19 @@
   "name": "Payment Engine (.NET 10)",
   "image": "mcr.microsoft.com/devcontainers/dotnet:1-10.0",
   "workspaceFolder": "/workspaces/${localWorkspaceFolderBasename}/PaymentEngine",
+  "forwardPorts": [5186],
+  "portsAttributes": {
+  "5186": {
+    "label": "Payment API",
+    "onAutoForward": "notify"
+    }
+  },
   "customizations": {
     "vscode": {
       "extensions": [
         "ms-dotnettools.csharp",
-        "ms-dotnettools.csdevkit"
+        "ms-dotnettools.csdevkit",
+        "humao.rest-client"
       ],
       "settings": {
         "dotnet.defaultSolution": "PaymentEngine.sln"
