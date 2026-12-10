@@ -19,7 +19,7 @@ dotnet run --project ClearBank.PaymentEngine.Api
 
 ## Testing
 
-You are free to use any test assertion or mocking libraries you are comfortable with. A few are already installed including FluentAssertions, Shouldly, Moq, FakeItEasy, and NSubstitute.
+You are free to use any test assertion or mocking libraries you are comfortable with. A few are already installed, including FluentAssertions, Shouldly, Moq, FakeItEasy, and NSubstitute.
 
 To generate a code coverage report:
 
