@@ -1,0 +1,14 @@
+@baseUrl = http://localhost:5186
+
+### Make payment - Faster Payments
+# PaymentScheme: 0 = FasterPayments, 1 = Bacs, 2 = Chaps
+POST {{baseUrl}}/api/payment
+Content-Type: application/json
+
+{
+  "creditorAccountNumber": "12345678",
+  "debtorAccountNumber": "87654321",
+  "amount": 100.50,
+  "paymentDate": "2026-12-09T12:00:00Z",
+  "paymentScheme": 0
+}
