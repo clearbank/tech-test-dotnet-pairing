@@ -1,8 +1,22 @@
-# .NET Pairing Exercises
+# .NET Pairing Exercise
 
-This repository contains two pairing exercises. You will be told which exercise to prepare for ahead of your session.
+This repository contains the Payment Engine exercise for your pairing session.
 
-- [Bank Account](BankAccount/) — a single-file dotnet 10 console app
-- [Payment Engine](PaymentEngine/) — a dotnet 10 API solution with unit tests
+## Getting Started
 
-Please familiarise yourself with the exercise code **before** the session. The pairing session will be guided — we will work together to extend and improve the existing code.
+Open the repository in [GitHub Codespaces](https://codespaces.new/clearbank/tech-test-dotnet-pairing?devcontainer_path=.devcontainer/payment-engine/devcontainer.json), or run it locally with the [.NET 10 SDK](https://dotnet.microsoft.com/download/dotnet/10.0):
+
+```shell
+dotnet restore
+dotnet build
+dotnet test
+dotnet run --project src/ClearBank.PaymentEngine.Api
+```
+
+To collect code coverage, run:
+
+```shell
+dotnet test --collect:"XPlat Code Coverage"
+```
+
+Please familiarise yourself with the codebase before the session. You are welcome to explore and experiment locally, but please do not make or submit code changes before the guided pairing session.

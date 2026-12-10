@@ -1,7 +1,7 @@
 {
   "name": "Payment Engine (.NET 10)",
   "image": "mcr.microsoft.com/devcontainers/dotnet:1-10.0",
-  "workspaceFolder": "/workspaces/${localWorkspaceFolderBasename}/PaymentEngine",
+  "workspaceFolder": "/workspaces/${localWorkspaceFolderBasename}",
   "forwardPorts": [5186],
   "portsAttributes": {
   "5186": {
