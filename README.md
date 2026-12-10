@@ -4,7 +4,7 @@ This repository contains the Payment Engine exercise for your pairing session.
 
 ## Getting Started
 
-Open the repository in [GitHub Codespaces](https://codespaces.new/clearbank/tech-test-dotnet-pairing?devcontainer_path=.devcontainer/payment-engine/devcontainer.json), or run it locally with the [.NET 10 SDK](https://dotnet.microsoft.com/download/dotnet/10.0):
+Open the repository in [GitHub Codespaces](https://codespaces.new/clearbank/tech-test-dotnet-pairing?devcontainer_path=.devcontainer/devcontainer.json), or run it locally with the [.NET 10 SDK](https://dotnet.microsoft.com/download/dotnet/10.0):
 
 ```shell
 dotnet restore
